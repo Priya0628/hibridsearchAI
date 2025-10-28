@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb_checkpoints/
+
+# Env / OS
+.env
+.DS_Store
+
+# Project-specific
+insights/.env
+insights/data/*.npy
